@@ -115,7 +115,7 @@ repos:
         always_run: true
 
   - repo: https://github.com/dbt-checkpoint/dbt-checkpoint
-    rev: v2.0.10
+    rev: v2.1.0
     hooks:
       # Require descriptions for dbt models
       - id: check-model-has-description
@@ -145,7 +145,7 @@ repos:
   # Python Linting & Formatting - Ruff
   # ==================================================
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.16.10
+    rev: v0.17.8
     hooks:
       # Python linting
       - id: ruff-check
